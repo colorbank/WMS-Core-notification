@@ -1,0 +1,74 @@
+## Ignore Visual Studio temporary files
+.vs/
+.vscode/
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.log
+
+## Ignore NuGet packages
+packages/
+*.nupkg
+
+## Ignore build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Bb]uild/
+[Bb]in/
+[Oo]bj/
+
+## Ignore test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+## Ignore user-specific files
+*.rsuser
+*.userosscache
+*.sln.docstates
+
+## Ignore sensitive files
+appsettings.Development.json
+appsettings.Production.json
+**/appsettings.*.json
+!**/appsettings.json
+
+## Ignore database files
+*.mdf
+*.ldf
+*.db
+*.db-shm
+*.db-wal
+
+## Ignore Migration files (optional - remove if you want to track migrations)
+**/Migrations/
+
+## Ignore publish profiles
+*.pubxml
+*.pubxml.user
+
+## Ignore Rider files
+.idea/
+
+## Ignore Mac files
+.DS_Store
+
+## Ignore Node modules (if using npm)
+node_modules/
+
+## Ignore Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+## Ignore Environment files
+.env
+.env.local
+.env.*.local
